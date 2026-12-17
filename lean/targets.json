@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-190149-B6CB-FiniteRankFreeByCyclicLinearity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "68b2d0b0a67c0275862660aed9f077be42c4ed1361519c7bfc2a29e33644c19b",
+      "source": {
+        "revision": "1cbdd42f76fd74f75901a27d9c9cce1737c4a19f",
+        "path": "README.md",
+        "sha256": "4c70be71aef5e99e4a97e106dfc4685773a9531edcd5b25dc44fb965b5befd50",
+        "authors": [
+          "C. Drutu",
+          "M. Sapir"
+        ],
+        "locator": "ConjectureBench, kourovka-main-19-016, statement.text, lines 1 and 2 before the signature",
+        "prior_credit": "Cornelia Druţu and Mark Sapir asked this in 2004 as Problem 1.2 of their first preprint and Problem 5 of its third version. J. O. Button recorded it as Problem 19.16 in the Kourovka Notebook. Bespoke Labs provides the catalog record."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every finite rank $n$ and every action of $\\mathbb Z$ by automorphisms of the free group $F_n$, does $F_n\\rtimes\\mathbb Z$ admit a faithful finite-dimensional representation over some field?",
+          "title": "Linearity of free-by-cyclic groups with finite-rank free kernel",
+          "value": "Can one represent the free group and its chosen automorphism by matrices without losing any element of the semidirect product?"
+        },
+        "zh": {
+          "statement": "给定任意有限秩 $n$，令 $\\mathbb Z$ 通过自同构作用在自由群 $F_n$ 上。每个这样的半直积 $F_n\\rtimes\\mathbb Z$ 是否都在某个域上有忠实的有限维表示？",
+          "title": "有限秩自由群与无限循环群的半直积是否为线性群",
+          "value": "能否同时用矩阵表示自由群及选定的自同构，并区分半直积中的任意两个元素？"
+        }
+      }
+    }
+  }
 }
