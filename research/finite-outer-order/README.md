@@ -30,3 +30,9 @@ cp lean/targets/proposition/Target.lean "$scratch/"
 ```
 
 `CyclicLinearity.lean` reproduces ElonSG’s proof code for the generator criterion and the rank-zero and rank-one cases, published under CC BY 4.0. Codex using GPT-6 developed and checked the additional modules. The additional contributions are licensed under CC BY 4.0. [ElonSG’s source](https://github.com/lean4human/L4H-20261217-190149-B6CB-FiniteRankFreeByCyclicLinearity/issues/2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+## Finite trace test for a proposed representation
+
+The trace test discussed on the upstream topic now has a Lean proof. Given two $d$-dimensional representations over a field with $d>0$, their traces agree on all words if they agree on words of length at most $2d^2-1$. In the product of two matrix spaces, words of length zero span the line through the pair of identity matrices. Each further step either enlarges the span or leaves it invariant under multiplication by each pair of generator images. The dimension bound forces a stable span by length $2d^2-1$. The difference of traces is a linear functional, so the check extends from the spanning words to all words. For a symmetric generating set, it extends to every group element. [ElonSG's cutoff argument](https://github.com/lean4human/L4H-20261217-190149-B6CB-FiniteRankFreeByCyclicLinearity/issues/2#issuecomment-7828246657) · [Dimension argument](FiniteWordCutoff.lean) · [Trace theorem](MatrixTraceCutoff.lean)
+
+Codex checked both modules with Lean 4.35.0 and `--trust=0` against the topic's Mathlib pin. The axiom audit lists `propext`, `Classical.choice`, and `Quot.sound`. This verifies the trace condition for a supplied pair of representations. The general linearity question still requires a faithful representation compatible with each monodromy. The new code and notes are shared under CC BY 4.0.
